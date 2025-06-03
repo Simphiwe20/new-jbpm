@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn2:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.omg.org/bpmn20" xmlns:bpmn2="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:bpsim="http://www.bpsim.org/schemas/1.0" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" xmlns:drools="http://www.jboss.org/drools" id="_sbx3sDGHEfC68ZfVAm9O9Q" xsi:schemaLocation="http://www.omg.org/spec/BPMN/20100524/MODEL BPMN20.xsd http://www.jboss.org/drools drools.xsd http://www.bpsim.org/schemas/1.0 bpsim.xsd http://www.omg.org/spec/DD/20100524/DC DC.xsd http://www.omg.org/spec/DD/20100524/DI DI.xsd " exporter="jBPM Process Modeler" exporterVersion="2.0" targetNamespace="http://www.omg.org/bpmn20">
+  <bpmn2:process id="Claims.escalate_to_manager" drools:packageName="com.leza.claims" drools:version="1.0" drools:adHoc="false" name="escalate_to_manager" isExecutable="true" processType="Public">
+    <bpmn2:sequenceFlow id="_33CA3895-AC3E-4EE9-A2DC-D68063D22BC1" sourceRef="_B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0" targetRef="_E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2"/>
+    <bpmn2:sequenceFlow id="_75B2DDE8-5705-4ADF-B664-367D778BE630" sourceRef="_E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2" targetRef="_D505EDE7-7F4D-41AA-92EE-EC76A4D4F216"/>
+    <bpmn2:startEvent id="_B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0">
+      <bpmn2:outgoing>_33CA3895-AC3E-4EE9-A2DC-D68063D22BC1</bpmn2:outgoing>
+    </bpmn2:startEvent>
+    <bpmn2:scriptTask id="_E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2" name="INIT" scriptFormat="http://www.java.com/java">
+      <bpmn2:extensionElements>
+        <drools:metaData name="elementname">
+          <drools:metaValue><![CDATA[INIT]]></drools:metaValue>
+        </drools:metaData>
+      </bpmn2:extensionElements>
+      <bpmn2:incoming>_33CA3895-AC3E-4EE9-A2DC-D68063D22BC1</bpmn2:incoming>
+      <bpmn2:outgoing>_75B2DDE8-5705-4ADF-B664-367D778BE630</bpmn2:outgoing>
+    </bpmn2:scriptTask>
+    <bpmn2:endEvent id="_D505EDE7-7F4D-41AA-92EE-EC76A4D4F216">
+      <bpmn2:incoming>_75B2DDE8-5705-4ADF-B664-367D778BE630</bpmn2:incoming>
+    </bpmn2:endEvent>
+  </bpmn2:process>
+  <bpmndi:BPMNDiagram id="_sbx3sTGHEfC68ZfVAm9O9Q">
+    <bpmndi:BPMNPlane id="_sbx3sjGHEfC68ZfVAm9O9Q" bpmnElement="Claims.escalate_to_manager">
+      <bpmndi:BPMNShape id="shape__D505EDE7-7F4D-41AA-92EE-EC76A4D4F216" bpmnElement="_D505EDE7-7F4D-41AA-92EE-EC76A4D4F216">
+        <dc:Bounds height="56.0" width="56.0" x="567.0" y="118.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2" bpmnElement="_E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2">
+        <dc:Bounds height="102.0" width="154.0" x="319.0" y="93.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="shape__B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0" bpmnElement="_B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0">
+        <dc:Bounds height="56.0" width="56.0" x="183.0" y="116.0"/>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="edge_shape__E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2_to_shape__D505EDE7-7F4D-41AA-92EE-EC76A4D4F216" bpmnElement="_75B2DDE8-5705-4ADF-B664-367D778BE630">
+        <di:waypoint xsi:type="dc:Point" x="396.0" y="144.0"/>
+        <di:waypoint xsi:type="dc:Point" x="595.0" y="146.0"/>
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="edge_shape__B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0_to_shape__E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2" bpmnElement="_33CA3895-AC3E-4EE9-A2DC-D68063D22BC1">
+        <di:waypoint xsi:type="dc:Point" x="211.0" y="144.0"/>
+        <di:waypoint xsi:type="dc:Point" x="396.0" y="144.0"/>
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+  <bpmn2:relationship id="_sbx3szGHEfC68ZfVAm9O9Q" type="BPSimData">
+    <bpmn2:extensionElements>
+      <bpsim:BPSimData>
+        <bpsim:Scenario xsi:type="bpsim:Scenario" id="default" name="Simulationscenario">
+          <bpsim:ScenarioParameters xsi:type="bpsim:ScenarioParameters"/>
+          <bpsim:ElementParameters xsi:type="bpsim:ElementParameters" elementRef="_E9E1CD3C-7D82-45E3-BAD9-1E125F9EDFD2" id="_sbx3tDGHEfC68ZfVAm9O9Q">
+            <bpsim:TimeParameters xsi:type="bpsim:TimeParameters">
+              <bpsim:ProcessingTime xsi:type="bpsim:Parameter">
+                <bpsim:NormalDistribution mean="0.0" standardDeviation="0.0"/>
+              </bpsim:ProcessingTime>
+            </bpsim:TimeParameters>
+            <bpsim:ResourceParameters xsi:type="bpsim:ResourceParameters">
+              <bpsim:Availability xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Availability>
+              <bpsim:Quantity xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:Quantity>
+            </bpsim:ResourceParameters>
+            <bpsim:CostParameters xsi:type="bpsim:CostParameters">
+              <bpsim:UnitCost xsi:type="bpsim:Parameter">
+                <bpsim:FloatingParameter value="0.0"/>
+              </bpsim:UnitCost>
+            </bpsim:CostParameters>
+          </bpsim:ElementParameters>
+          <bpsim:ElementParameters xsi:type="bpsim:ElementParameters" elementRef="_B95A71BD-8FA8-4BFD-902A-AD3A29A8C9D0" id="_sbx3tTGHEfC68ZfVAm9O9Q">
+            <bpsim:TimeParameters xsi:type="bpsim:TimeParameters">
+              <bpsim:ProcessingTime xsi:type="bpsim:Parameter">
+                <bpsim:NormalDistribution mean="0.0" standardDeviation="0.0"/>
+              </bpsim:ProcessingTime>
+            </bpsim:TimeParameters>
+          </bpsim:ElementParameters>
+        </bpsim:Scenario>
+      </bpsim:BPSimData>
+    </bpmn2:extensionElements>
+    <bpmn2:source>_sbx3sDGHEfC68ZfVAm9O9Q</bpmn2:source>
+    <bpmn2:target>_sbx3sDGHEfC68ZfVAm9O9Q</bpmn2:target>
+  </bpmn2:relationship>
+</bpmn2:definitions>
